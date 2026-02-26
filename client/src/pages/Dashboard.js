@@ -102,7 +102,6 @@ export default function Dashboard() {
                   borderRadius: "5px",
                   cursor: "pointer",
                   width: "100px",
-                  padding: "10px",
                 }}
               >
                 Cancel
