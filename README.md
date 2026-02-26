@@ -6,8 +6,9 @@ This project was developed as part of the `Bellcorp Studio Engineering Assignmen
 
 ## Live Demo's
 
-Frontend:
-Backend API:
+Frontend: https://bellcorpstudioemmnt-chandu-naidus-projects.vercel.app
+
+Backend: https://bellcorpstudio-emmnt-api.onrender.com
 
 ## Technologies I've Used:
 
