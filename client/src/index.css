@@ -166,3 +166,8 @@ button {
   flex-wrap: wrap;
   margin-bottom: 15px;
 }
+
+.cancel-btn:hover {
+  background-color: #cc0000 !important;
+  transition: 0.3s;
+}
